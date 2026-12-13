@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lean-csv-filter"
+version = "0.6.5"
+description = "Lightweight Python CLI utility (c93b03) for csv filter with clean stdout formatting."
+authors = [{ name = "laurabauer-stack" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
